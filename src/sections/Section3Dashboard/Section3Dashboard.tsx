@@ -6,7 +6,7 @@ import DashboardMockup from './DashboardMockup';
 import fieldBg from '../../assets/san-carlos/volcan-arenal-1.webp';
 
 const DEMO_URL = 'https://whoisdavid22.github.io/agrosentinel/';
-const REPO_URL = 'https://github.com/whoisdavid22/agrosentinel';
+const REPO_URL = 'https://github.com/whoisdavid22/whoisdavid22.github.io';
 
 type NavLink = { label: string; id: string } | { label: string; href: string };
 

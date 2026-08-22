@@ -76,7 +76,7 @@ export default function Section2Reveal() {
           </div>
 
           <a
-            href="https://github.com/whoisdavid22/agrosentinel"
+            href="https://github.com/whoisdavid22/whoisdavid22.github.io"
             target="_blank"
             rel="noreferrer"
             className="hidden md:block bg-white text-gray-900 text-sm font-semibold px-6 py-2.5 rounded-full hover:bg-gray-100"
